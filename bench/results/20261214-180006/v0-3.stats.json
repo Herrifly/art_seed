@@ -1,0 +1,13 @@
+{
+  "turns": 62,
+  "llm_calls": 62,
+  "prompt_tokens": 1899571,
+  "completion_tokens": 8711,
+  "cached_tokens": 1841152,
+  "peak_prompt_tokens": 60297,
+  "tool_calls": 61,
+  "stop_reason": "done",
+  "duration_s": 77.7,
+  "total_tokens": 1908282,
+  "cache_hit_rate": 0.969
+}

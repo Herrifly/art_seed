@@ -1,0 +1,13 @@
+{
+  "turns": 2,
+  "llm_calls": 1,
+  "prompt_tokens": 599,
+  "completion_tokens": 112,
+  "cached_tokens": 384,
+  "peak_prompt_tokens": 599,
+  "tool_calls": 2,
+  "stop_reason": "crash: HTTPError: {\"error\":{\"message\":\"The `reasoning_content` in the thinking mode must be passed back to the API. (request_id: 15ebd0c1-e576-4f54-a502-d041931b4603)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_request_error\"}}",
+  "duration_s": 1.4,
+  "total_tokens": 711,
+  "cache_hit_rate": 0.641
+}
