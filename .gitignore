@@ -5,7 +5,8 @@ __pycache__/
 
 # C extensions
 *.so
-
+.venv
+.idea
 # Distribution / packaging
 .Python
 build/
@@ -221,3 +222,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# art_seed
+.art_seed/
+bench/runs/

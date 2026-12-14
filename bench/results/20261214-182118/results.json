@@ -1,0 +1,98 @@
+[
+  {
+    "config": "v1-lazy",
+    "run": 1,
+    "turns": 67,
+    "llm_calls": 74,
+    "prompt_tokens": 534085,
+    "completion_tokens": 17003,
+    "cached_tokens": 414972,
+    "peak_prompt_tokens": 11097,
+    "tool_calls": 66,
+    "tool_errors": 0,
+    "compactions_stage1": 10,
+    "compactions_stage2": 7,
+    "stop_reason": "done",
+    "duration_s": 98.4,
+    "tools_schema_chars": 3284,
+    "system_prompt_chars": 2028,
+    "skills_loaded": [
+      "warehouse"
+    ],
+    "total_tokens": 551088,
+    "cache_hit_rate": 0.777,
+    "verify": {
+      "batches_submitted": 30,
+      "batches_correct": 30,
+      "wrong_batches": [],
+      "audit_code": true,
+      "total": true,
+      "score": 1.0,
+      "success": true
+    }
+  },
+  {
+    "config": "v1-lazy",
+    "run": 2,
+    "turns": 68,
+    "llm_calls": 75,
+    "prompt_tokens": 532679,
+    "completion_tokens": 15006,
+    "cached_tokens": 415612,
+    "peak_prompt_tokens": 10911,
+    "tool_calls": 67,
+    "tool_errors": 0,
+    "compactions_stage1": 10,
+    "compactions_stage2": 7,
+    "stop_reason": "done",
+    "duration_s": 94.8,
+    "tools_schema_chars": 3284,
+    "system_prompt_chars": 2028,
+    "skills_loaded": [
+      "warehouse"
+    ],
+    "total_tokens": 547685,
+    "cache_hit_rate": 0.78,
+    "verify": {
+      "batches_submitted": 30,
+      "batches_correct": 30,
+      "wrong_batches": [],
+      "audit_code": true,
+      "total": true,
+      "score": 1.0,
+      "success": true
+    }
+  },
+  {
+    "config": "v1-lazy",
+    "run": 3,
+    "turns": 67,
+    "llm_calls": 74,
+    "prompt_tokens": 529320,
+    "completion_tokens": 16185,
+    "cached_tokens": 408444,
+    "peak_prompt_tokens": 11076,
+    "tool_calls": 66,
+    "tool_errors": 0,
+    "compactions_stage1": 10,
+    "compactions_stage2": 7,
+    "stop_reason": "done",
+    "duration_s": 98.0,
+    "tools_schema_chars": 3284,
+    "system_prompt_chars": 2028,
+    "skills_loaded": [
+      "warehouse"
+    ],
+    "total_tokens": 545505,
+    "cache_hit_rate": 0.772,
+    "verify": {
+      "batches_submitted": 30,
+      "batches_correct": 30,
+      "wrong_batches": [],
+      "audit_code": true,
+      "total": true,
+      "score": 1.0,
+      "success": true
+    }
+  }
+]

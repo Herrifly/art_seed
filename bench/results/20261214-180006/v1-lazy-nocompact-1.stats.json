@@ -1,0 +1,21 @@
+{
+  "turns": 66,
+  "llm_calls": 66,
+  "prompt_tokens": 2187782,
+  "completion_tokens": 10607,
+  "cached_tokens": 2130045,
+  "peak_prompt_tokens": 63455,
+  "tool_calls": 65,
+  "tool_errors": 0,
+  "compactions_stage1": 0,
+  "compactions_stage2": 0,
+  "stop_reason": "done",
+  "duration_s": 94.2,
+  "tools_schema_chars": 3284,
+  "system_prompt_chars": 1872,
+  "skills_loaded": [
+    "warehouse"
+  ],
+  "total_tokens": 2198389,
+  "cache_hit_rate": 0.974
+}

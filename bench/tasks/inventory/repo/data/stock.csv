@@ -1,0 +1,13 @@
+sku,name,category,qty,unit_price
+SKU-0001,Bolt M6,hardware,120,0.15
+SKU-0002,Nut M6,hardware,300,0.05
+SKU-0003,Washer M6,hardware,4,0.02
+SKU-0010,Cable 2m,electrical,15,3.90
+SKU-0011,Plug EU,electrical,2,2.50
+SKU-0012,Switch,electrical,7,4.20
+SKU-0020,Paint white 1l,paint,9,12.00
+SKU-0021,Brush 50mm,paint,3,3.40
+SKU-0030,Glue 100ml,consumables,30,2.10
+SKU-0031,Tape 25m,consumables,1,1.80
+SKU-0042,Primer 1l,paint,0,12.50
+SKU-0050,Gloves,consumables,40,1.20

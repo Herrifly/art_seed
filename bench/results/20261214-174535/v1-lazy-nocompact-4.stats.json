@@ -1,0 +1,19 @@
+{
+  "turns": 17,
+  "llm_calls": 17,
+  "prompt_tokens": 195484,
+  "completion_tokens": 4405,
+  "cached_tokens": 183040,
+  "peak_prompt_tokens": 16340,
+  "tool_calls": 22,
+  "tool_errors": 0,
+  "compactions_stage1": 0,
+  "compactions_stage2": 0,
+  "stop_reason": "done",
+  "duration_s": 25.6,
+  "tools_schema_chars": 3272,
+  "system_prompt_chars": 1755,
+  "skills_loaded": [],
+  "total_tokens": 199889,
+  "cache_hit_rate": 0.936
+}
